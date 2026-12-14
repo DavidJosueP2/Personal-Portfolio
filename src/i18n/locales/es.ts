@@ -399,7 +399,7 @@ export const es: DeepString<typeof en> = {
     },
     profile: {
       lead: "Desarrollador Full Stack, <1>microservicios de corazón.</1>",
-      copy: "Soy David Barragán, con <1>un año de experiencia profesional</1> creando software web y móvil, desarrollando microservicios y trabajando en entornos cloud. Aplico Clean Architecture y Domain-Driven Design (DDD) para construir servicios backend confiables, con código limpio, escalable y fácil de evolucionar a medida que crece el producto. Me importa la calidad del código.",
+      copy: "Soy David Barragán, ingeniero de software con <1>un año de experiencia profesional</1> creando software web y móvil, desarrollando microservicios y trabajando en entornos cloud. Aplico Clean Architecture y Domain-Driven Design (DDD) para construir servicios backend confiables, con código limpio, escalable y fácil de evolucionar a medida que crece el producto. Me importa la calidad del código.",
       educationHeading: "Educación",
       degree: "Ingeniería en Software",
       languagesHeading: "Idiomas",

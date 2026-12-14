@@ -1,0 +1,39 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{portfolio-cover-letter}
+
+\RequirePackage{fontspec}
+\RequirePackage{babel}
+\RequirePackage{microtype}
+\RequirePackage[letterpaper,margin=1.22in,top=1.1in]{geometry}
+\RequirePackage{xcolor}
+\RequirePackage[hidelinks,bookmarks=false,pdfpagelabels=false]{hyperref}
+
+\setmainfont{texgyretermes-regular.otf}[ItalicFont=texgyretermes-italic.otf]
+\newfontfamily\letterHeadingFont{Georgia}
+\definecolor{letterBlue}{HTML}{263F59}
+\definecolor{letterAccent}{HTML}{A55D4E}
+\definecolor{letterRule}{HTML}{BFC8CF}
+\hypersetup{pdfauthor={David Barragán},pdftitle={David Barragán},pdfdisplaydoctitle}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.95\baselineskip}
+\linespread{1.23}
+\raggedright
+
+\newcommand{\letterHeading}{%
+  {\letterHeadingFont\fontsize{32}{37}\selectfont\bfseries\color{letterBlue}David Barragán\par}%
+  \nobreak\vspace{13pt}%
+  \nointerlineskip
+  \hbox to \linewidth{%
+    {\color{letterAccent}\rule[-0.5pt]{0.52in}{1.6pt}}%
+    \hspace{5pt}%
+    {\color{letterRule}\leaders\hrule height 0.55pt\hfill}%
+  }%
+  \nobreak\vspace{14pt}%
+}
+
+\newcommand{\letterClosing}[1]{%
+  #1\par\nobreak
+  {\setlength{\parskip}{4pt}%
+    \color{letterBlue}\fontsize{17}{21}\selectfont\itshape David\par}%
+}
