@@ -385,7 +385,7 @@ export const en = {
     },
     profile: {
       lead: "Full-stack developer, <1>microservices at heart.</1>",
-      copy: "I’m David Barragán, with <1>one year of professional experience</1> building web and mobile software, developing microservices, and working in cloud environments. I use Clean Architecture and domain-driven design (DDD) to build reliable backend services, with clean, scalable code that’s easy to improve as the product grows. I care about code quality.",
+      copy: "I’m David Barragán, a software engineer with <1>one year of professional experience</1> building web and mobile software, developing microservices, and working in cloud environments. I use Clean Architecture and domain-driven design (DDD) to build reliable backend services, with clean, scalable code that’s easy to improve as the product grows. I care about code quality.",
       educationHeading: "Education",
       degree: "Software Engineering",
       languagesHeading: "Languages",

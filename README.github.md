@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <strong>Software Engineering student</strong><br />
+  <strong>Software Engineer</strong><br />
   <samp>21 years old · Ambato, Ecuador</samp>
 </p>
 
@@ -86,7 +86,7 @@
 
 <p align="center">
   <strong>Software Engineering</strong><br />
-  Universidad Técnica de Ambato · In progress
+  Universidad Técnica de Ambato · 2022–2026
 </p>
 
 <h2 align="center">✦ Tech Stack</h2>

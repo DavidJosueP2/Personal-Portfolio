@@ -19,3 +19,12 @@ npm run cv:build
 ```
 
 Si ambos CV compilan en una página, el comando actualiza los dos PDF en `src/assets/docs/`. Incluye los PDF actualizados junto con los cambios en los archivos LaTeX. El botón CV abre el PDF del idioma activo en otra pestaña. La compilación del sitio usa los PDF ya generados.
+
+## Cartas de presentación
+
+Las cartas en [español](cover-letter/david-barragan-cover-letter-es.tex) e [inglés](cover-letter/david-barragan-cover-letter-en.tex) se compilan por separado para acompañar el CV en una postulación. Desde `cv/cover-letter/`, ejecuta el comando del idioma que necesites.
+
+```sh
+xelatex -halt-on-error david-barragan-cover-letter-es.tex
+xelatex -halt-on-error david-barragan-cover-letter-en.tex
+```
