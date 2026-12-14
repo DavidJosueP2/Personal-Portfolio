@@ -102,7 +102,7 @@ function Profile() {
           <div id="education">
             <h4 className="about-subheading">{t("about.profile.educationHeading")}</h4>
             <p className="about-list-title">{t("about.profile.degree")}</p>
-            <p className="about-detail">{university}</p>
+            <p className="about-detail">{university} · 2022–2026</p>
           </div>
           <div>
             <h4 className="about-subheading">{t("about.profile.languagesHeading")}</h4>
